@@ -1,4 +1,4 @@
 
 
 
-![sdsdsd](http://activefolders.cybera.wikispaces.net/file/view/ActiveFolders-architecture.jpg/515602284/ActiveFolders-architecture.jpg)
+![Final Architecture](https://drive.google.com/open?id=0B4dgbejJ3ReKaHFjS1FOY1ZLWkk&authuser=0)
