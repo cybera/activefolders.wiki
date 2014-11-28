@@ -1,4 +1,8 @@
+#### November 2014
+![Final Architecture](https://github.com/cybera/activefolders/blob/master/docs/ActiveFolders-architecture.jpg)
 
-[November 2014](https://drive.google.com/open?id=0B4dgbejJ3ReKaHFjS1FOY1ZLWkk&authuser=0)
+#### May 2014
+![May 2014](https://github.com/cybera/activefolders/blob/master/docs/ActiveFolders-architecture-May.jpg)
 
-[Final Architecture](https://drive.google.com/open?id=0B4dgbejJ3ReKaHFjS1FOY1ZLWkk&authuser=0)
+#### Original Proposed Architecture
+![May 2014](https://github.com/cybera/activefolders/blob/master/docs/ActiveFolders-architecture-Paul-Lu.jpg)
